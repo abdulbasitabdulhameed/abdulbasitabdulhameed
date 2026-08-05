@@ -1,16 +1,19 @@
-## Hi there 👋
+# Basit Abdulhameed
 
-<!--
-**abdulbasitabdulhameed/abdulbasitabdulhameed** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Data Analyst passionate about transforming raw data into meaningful insights. I specialize in data cleaning, analysis, and data visualization using Power BI, SQL, Excel, Power Query, and DAX. I enjoy building practical projects that solve business problems and support data driven decision making.
 
-Here are some ideas to get you started:
+## Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Power BI
+* SQL
+* Microsoft Excel
+* Power Query
+* DAX
+
+## Areas of Interest
+
+* Business Intelligence
+* Data Visualization
+* Dashboard Development
+* Data Cleaning and Transformation
+* Business Analytics
