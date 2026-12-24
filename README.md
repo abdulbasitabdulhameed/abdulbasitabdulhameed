@@ -1,4 +1,4 @@
-# Basit Abdulhameed
+# Abdulbasit Abdulhameed
 
 I am a Data Analyst. I work with Power BI, SQL, Microsoft Excel, Power Query and DAX to clean, analyse and visualise data. I turn raw data into clear insights that support business decisions.
 
