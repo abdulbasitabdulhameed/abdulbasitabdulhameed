@@ -1,6 +1,6 @@
 # Basit Abdulhameed
 
-I am a Data Analyst passionate about transforming raw data into meaningful insights. I work with Power BI, SQL, Microsoft Excel, Power Query, and DAX to clean, analyze, and visualize data. I enjoy solving business problems by turning data into clear insights that support informed decision making.
+I am a Data Analyst. I work with Power BI, SQL, Microsoft Excel, Power Query and DAX to clean, analyse and visualise data. I turn raw data into clear insights that support business decisions.
 
 ## Skills
 
